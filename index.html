@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>J. Dabney | Portfolio Template</title>
+    <!-- Google Fonts: Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,400;0,600;1,700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- STICKY NAVBAR -->
+    <nav id="navbar">
+        <div class="container nav-container">
+            <div class="logo">
+                <!-- REPLACE THIS WITH YOUR ACTUAL LOGO IMAGE -->
+                <span class="logo-text">J. DABNEY</span>
+            </div>
+            <ul class="nav-links">
+                <li><a href="#work">Work</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#testimonials">Testimonials</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <div class="menu-toggle" id="mobile-menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- HERO SECTION -->
+    <section id="hero">
+        <div class="container hero-content">
+            <h1 class="fade-in">Capturing Vision <br>Through <em>Design & Lens.</em></h1> <!-- EDIT THIS TEXT -->
+            <p class="fade-in delay-1">Senior Creative specializing in photography, videography, and brand identity.</p> <!-- EDIT THIS TEXT -->
+            <div class="hero-btns fade-in delay-2">
+                <a href="#work" class="btn btn-primary">View Work</a>
+                <a href="#contact" class="btn btn-secondary">Contact Me</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- WORK / PORTFOLIO SECTION -->
+    <section id="work">
+        <div class="container">
+            <h2 class="section-title">Selected Work</h2>
+            
+            <!-- Filter Buttons -->
+            <div class="filters">
+                <button class="filter-btn active" data-filter="all">All</button>
+                <button class="filter-btn" data-filter="photo">Photo</button>
+                <button class="filter-btn" data-filter="video">Video</button>
+                <button class="filter-btn" data-filter="design">Design</button>
+            </div>
+
+            <!-- Portfolio Grid -->
+            <div class="portfolio-grid">
+                <!-- Project Card 1 -->
+                <div class="project-card" data-category="photo">
+                    <div class="card-img">
+                        <img src="https://picsum.photos/seed/p1/600/400" alt="Project 1" loading="lazy"> <!-- REPLACE THIS WITH YOUR PROJECT IMAGE -->
+                    </div>
+                    <div class="card-info">
+                        <span class="category">Photography</span>
+                        <h3>Urban Exploration</h3>
+                        <p>A study of light and shadow in the city.</p>
+                        <button class="open-modal" data-project="1">View Details</button>
+                    </div>
+                </div>
+                <!-- Project Card 2 -->
+                <div class="project-card" data-category="video">
+                    <div class="card-img">
+                        <img src="https://picsum.photos/seed/p2/600/400" alt="Project 2" loading="lazy">
+                    </div>
+                    <div class="card-info">
+                        <span class="category">Video</span>
+                        <h3>Cinematic Motion</h3>
+                        <p>Short film exploring natural landscapes.</p>
+                        <button class="open-modal" data-project="2">View Details</button>
+                    </div>
+                </div>
+                <!-- Project Card 3 -->
+                <div class="project-card" data-category="design">
+                    <div class="card-img">
+                        <img src="https://picsum.photos/seed/p3/600/400" alt="Project 3" loading="lazy">
+                    </div>
+                    <div class="card-info">
+                        <span class="category">Design</span>
+                        <h3>Brand Identity</h3>
+                        <p>Minimalist branding for a tech startup.</p>
+                        <button class="open-modal" data-project="3">View Details</button>
+                    </div>
+                </div>
+                <!-- Add 6 more cards here following the same structure -->
+                <div class="project-card" data-category="photo"><div class="card-img"><img src="https://picsum.photos/seed/p4/600/400" alt="P4"></div><div class="card-info"><span class="category">Photo</span><h3>Portrait Series</h3><p>Capturing human emotion.</p><button class="open-modal">View Details</button></div></div>
+                <div class="project-card" data-category="video"><div class="card-img"><img src="https://picsum.photos/seed/p5/600/400" alt="P5"></div><div class="card-info"><span class="category">Video</span><h3>Commercial Reel</h3><p>High-energy brand storytelling.</p><button class="open-modal">View Details</button></div></div>
+                <div class="project-card" data-category="design"><div class="card-img"><img src="https://picsum.photos/seed/p6/600/400" alt="P6"></div><div class="card-info"><span class="category">Design</span><h3>UI/UX Design</h3><p>Modern mobile app interface.</p><button class="open-modal">View Details</button></div></div>
+                <div class="project-card" data-category="photo"><div class="card-img"><img src="https://picsum.photos/seed/p7/600/400" alt="P7"></div><div class="card-info"><span class="category">Photo</span><h3>Nature Macro</h3><p>The beauty in small details.</p><button class="open-modal">View Details</button></div></div>
+                <div class="project-card" data-category="video"><div class="card-img"><img src="https://picsum.photos/seed/p8/600/400" alt="P8"></div><div class="card-info"><span class="category">Video</span><h3>Music Video</h3><p>Visualizing rhythm and sound.</p><button class="open-modal">View Details</button></div></div>
+                <div class="project-card" data-category="design"><div class="card-img"><img src="https://picsum.photos/seed/p9/600/400" alt="P9"></div><div class="card-info"><span class="category">Design</span><h3>Packaging</h3><p>Sustainable product design.</p><button class="open-modal">View Details</button></div></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SERVICES SECTION -->
+    <section id="services">
+        <div class="container">
+            <h2 class="section-title">Services</h2>
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon">📷</div>
+                    <h3>Photography</h3>
+                    <p>Professional headshots, events, and commercial photography tailored to your brand.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">🎥</div>
+                    <h3>Videography</h3>
+                    <p>From concept to final cut, creating engaging video content for all platforms.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">🎨</div>
+                    <h3>Graphic Design</h3>
+                    <p>Visual storytelling through logos, print materials, and digital assets.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">✨</div>
+                    <h3>Branding</h3>
+                    <p>Building cohesive brand identities that resonate with your target audience.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ABOUT SECTION -->
+    <section id="about">
+        <div class="container about-container">
+            <div class="about-img">
+                <img src="https://picsum.photos/seed/me/500/600" alt="Profile Photo"> <!-- REPLACE WITH YOUR PHOTO -->
+            </div>
+            <div class="about-text">
+                <h2 class="section-title">About Me</h2>
+                <p>Hello! I'm a creative professional with over 8 years of experience in the visual arts. I believe that every project is an opportunity to tell a unique story through intentional design and powerful imagery.</p> <!-- EDIT THIS TEXT -->
+                <p>My approach combines technical precision with artistic intuition, ensuring that every deliverable not only looks great but also achieves its strategic goals.</p>
+                
+                <div class="skills">
+                    <h3>Skills</h3>
+                    <div class="skills-container">
+                        <span class="skill-chip">Adobe Premiere</span>
+                        <span class="skill-chip">Photoshop</span>
+                        <span class="skill-chip">Lightroom</span>
+                        <span class="skill-chip">Figma</span>
+                        <span class="skill-chip">Brand Strategy</span>
+                        <span class="skill-chip">Art Direction</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- TESTIMONIALS SECTION -->
+    <section id="testimonials">
+        <div class="container">
+            <h2 class="section-title">Client Love</h2>
+            <div class="testimonials-grid">
+                <div class="testimonial-card">
+                    <p>"Working with J. Dabney was a game-changer for our brand. The attention to detail is unmatched."</p>
+                    <h4>— Alex Rivera, CEO</h4>
+                </div>
+                <div class="testimonial-card">
+                    <p>"The photography captured our event perfectly. Professional, punctual, and incredibly talented."</p>
+                    <h4>— Sarah Jenkins, Event Director</h4>
+                </div>
+                <div class="testimonial-card">
+                    <p>"A true creative partner. They took our vague ideas and turned them into a stunning visual identity."</p>
+                    <h4>— Mark Thompson, Founder</h4>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CONTACT SECTION -->
+    <section id="contact">
+        <div class="container contact-container">
+            <div class="contact-form-area">
+                <h2 class="section-title">Get In Touch</h2>
+                <form id="contact-form">
+                    <div class="form-group">
+                        <label for="name">Name</label>
+                        <input type="text" id="name" name="name" required placeholder="Your Name">
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email</label>
+                        <input type="email" id="email" name="email" required placeholder="your@email.com">
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Message</label>
+                        <textarea id="message" name="message" rows="5" required placeholder="Tell me about your project..."></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary">Send Message</button>
+                </form>
+            </div>
+            <div class="contact-info">
+                <h3>Quick Links</h3>
+                <ul class="social-links">
+                    <li><a href="#">Instagram</a></li>
+                    <li><a href="#">YouTube</a></li>
+                    <li><a href="#">TikTok</a></li>
+                    <li><a href="mailto:hello@example.com">Email Me</a></li>
+                </ul>
+                <p>Based in New York, available worldwide.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <div class="container footer-content">
+            <p>&copy; 2024 J. Dabney. All rights reserved.</p>
+            <button id="back-to-top">↑</button>
+        </div>
+    </footer>
+
+    <!-- MODAL FOR PROJECTS -->
+    <div id="project-modal" class="modal">
+        <div class="modal-content">
+            <span class="close-modal-btn">&times;</span>
+            <div id="modal-body">
+                <!-- Content injected by JS -->
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
